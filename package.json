@@ -1,4 +1,6 @@
 {
+  "homepage": "https://<your-username>.github.io/<repo-name>/",
+
   "name": "react-tailwind-practice",
   "private": true,
   "version": "0.0.0",
